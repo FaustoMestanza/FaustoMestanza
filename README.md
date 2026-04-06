@@ -41,4 +41,5 @@ Microservices-based system for managing inventory and student loans.
 ## 📫 Contact
 
 - GitHub: https://github.com/FaustoMestanza
-- LinkedIn: [TU LINK]
+- LinkedIn: https://www.linkedin.com/in/fausto-mestanza
+  
