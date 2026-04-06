@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Fausto Mestanza
 
-<!--
-**FaustoMestanza/FaustoMestanza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Backend & Cloud Developer | Microservices | Django | Azure
 
-Here are some ideas to get you started:
+I am an IT Engineer focused on building scalable web and mobile systems using microservices architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+- 💻 Backend Developer with Python (Django, DRF)
+- ☁️ Experience with Azure, Render, Vercel
+- ⚙️ CI/CD with GitHub Actions & Docker
+- 📱 Mobile development with Flutter
+- 🌐 Frontend with React
+
+## 🚀 Featured Project
+
+### 📦 Inventory & Loan Management System
+
+Microservices-based system for managing inventory and student loans.
+
+**Tech Stack:**
+- Django REST Framework
+- Docker
+- PostgreSQL (Neon)
+- Azure & Render
+- JWT Authentication
+
+**Microservices:**
+- Users Service
+- Inventory Service
+- Loan Service
+- QR Label Service
+
+## 🛠️ Technologies
+
+- Python | Django | REST APIs
+- Docker | CI/CD | GitHub Actions
+- Azure | Render | Vercel
+- PostgreSQL | MySQL
+
+## 📫 Contact
+
+- GitHub: https://github.com/FaustoMestanza
+- LinkedIn: [TU LINK]
